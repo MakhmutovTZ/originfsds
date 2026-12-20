@@ -29,6 +29,7 @@
   <link rel="preload" as="image" href="assets/portrait.webp" fetchpriority="high">
   <link rel="stylesheet" href="styles.css?v=20261123-grid">
 
+  <link rel="stylesheet" href="/video/video.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -61,7 +62,7 @@
   }
   </script>
 </head>
-<body>
+<body class="home-with-video">
   <div class="grain" aria-hidden="true"></div>
   <div class="page-grid" aria-hidden="true"></div>
 
@@ -72,6 +73,7 @@
       <a href="#works">Проекты</a>
       <a href="/music/">Музыка</a>
       <a href="/books/">Книги</a>
+      <a href="/video/">Видео</a>
       <a href="#about">О проекте</a>
       <a href="/timur-makhmutov/">Автор</a>
       <a href="https://t.me/aikillart" target="_blank" rel="noopener noreferrer">Канал</a>
@@ -114,26 +116,27 @@
       </div>
 
       <div class="featured-grid">
-        <article class="feature-card feature-music category-card" aria-labelledby="music-card-title">
+        <a class="feature-card feature-music category-card" href="/music/" aria-label="Музыка MAKHMUTOV — открыть все релизы">
           <div class="feature-index">01</div>
-          <a class="category-covers" href="/music/happy-birthday/" aria-label="Happy Birthday — сингл и анимационный клип">
+          <div class="category-covers" aria-label="Обложки музыкальных релизов MAKHMUTOV">
             <figure class="category-cover">
               <img src="assets/lyubov-v-stile-tennis.webp" alt="Обложка сингла «Любовь в стиле Tennis»" width="1600" height="1600" loading="lazy">
+              <figcaption>Любовь в стиле Tennis</figcaption>
             </figure>
             <figure class="category-cover">
               <img src="assets/happy-birthday.webp" alt="Обложка сингла «Happy Birthday»" width="1600" height="1600" loading="lazy">
+              <figcaption>Happy Birthday</figcaption>
             </figure>
-          </a>
+          </div>
           <div class="feature-body">
             <p class="project-type">Музыка · 4 релиза</p>
-            <h3 id="music-card-title">Музыка</h3>
-            <p>«Happy Birthday» — сингл и анимационный клип MAKHMUTOV.</p>
+            <h3>Музыка</h3>
+            <p>Песни MAKHMUTOV на стыке тёмной электроники и альтернативного попа — синглы, EP и альбомы.</p>
             <div class="feature-actions">
-              <a class="btn feature-card-cta" href="/music/happy-birthday/">Happy Birthday <span aria-hidden="true">→</span></a>
-              <a class="text-link card-secondary-link" href="/music/">Все релизы <span aria-hidden="true">→</span></a>
+              <span class="btn feature-card-cta">Все релизы <span aria-hidden="true">→</span></span>
             </div>
           </div>
-        </article>
+        </a>
 
         <a class="feature-card category-card" href="/books/" aria-label="Книги MAKHMUTOV — открыть все книги">
           <div class="feature-index">02</div>
@@ -203,9 +206,20 @@
           </div>
         </article>
 
-        <article class="future-card" aria-label="Будущее направление: видео">
-          <span class="future-no">06</span>
-          <div><h3>Видео</h3><p>COMING SOON</p></div>
+        <article class="feature-card feature-video" aria-labelledby="video-card-title">
+          <div class="feature-index">06</div>
+          <a class="feature-media video-cover" href="/video/" aria-label="Видео — открыть клип Happy Birthday">
+            <img src="/assets/happy-birthday-video.webp" alt="Постер клипа «Happy Birthday» — MAKHMUTOV" width="1600" height="900" loading="lazy">
+          </a>
+          <div class="feature-body">
+            <p class="project-type">Видео · Анимационный клип</p>
+            <h3 id="video-card-title" lang="en">Happy Birthday</h3>
+            <p>Я хотел, чтобы они все пришли. Правда хотел.</p>
+            <div class="feature-actions">
+              <a class="btn" href="/video/">Смотреть клип <span aria-hidden="true">→</span></a>
+              <a class="text-link card-secondary-link" href="https://www.youtube.com/watch?v=7JX56CXlQ58" target="_blank" rel="noopener noreferrer">На YouTube <svg class="external-arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            </div>
+          </div>
         </article>
       </div>
     </section>
