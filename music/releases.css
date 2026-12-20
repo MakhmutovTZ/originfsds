@@ -4,11 +4,58 @@
   .single-release .detail-hero-copy { padding-right: 22px; }
   .single-release .fact { min-width: 0; overflow-wrap: anywhere; }
 }
-@media (min-width: 1051px) and (max-width: 1210px) {
-  .release-grid .release-card:not(.release-card-current) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
-  .release-grid .release-card:not(.release-card-current) .release-card-body { padding: 18px; min-width: 0; }
-  .release-grid .release-card:not(.release-card-current) .btn { min-width: min(100%, 210px); }
+
+/* A full-width current release, then a row of square covers. */
+.music-releases {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
-@media (max-width: 360px) {
-  .release-grid .release-card-body { padding: 22px; }
+.music-releases .release-card {
+  min-height: 0;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
 }
+.music-releases .release-art {
+  width: 100%;
+  aspect-ratio: 1;
+  align-self: center;
+}
+.music-releases .release-card-body {
+  padding: clamp(18px, 2.2vw, 34px);
+  min-width: 0;
+}
+.music-releases .release-card-body h2 { text-wrap: balance; }
+.music-releases .release-card-body > p:not(.project-type) { margin: 4px 0 0; }
+.music-releases .release-card-actions { margin-top: auto; padding-top: 26px; }
+.music-releases .btn { min-width: min(100%, 210px); }
+.music-releases .release-card-current {
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: auto;
+}
+.music-releases .release-card-current .release-card-body { padding: clamp(22px, 4vw, 56px); }
+.music-releases .release-card-current .release-card-actions { margin-top: 0; padding-top: 30px; }
+.single-release #listen { scroll-margin-top: 76px; }
+
+@media (min-width: 821px) and (max-width: 1030px) {
+  .music-releases { gap: 14px; }
+  .music-releases .release-card:not(.release-card-current) h2 { font-size: clamp(24px, 2.9vw, 29px); }
+  .music-releases .project-type { letter-spacing: .15em; }
+}
+@media (max-width: 820px) {
+  .music-releases { grid-template-columns: minmax(0, 1fr); }
+  .music-releases .release-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+  }
+  .music-releases .release-card-actions { margin-top: 0; padding-top: 18px; }
+  .music-releases .release-card-body { padding: 22px; }
+}
+@media (max-width: 660px) {
+  .music-releases .release-card {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+  .music-releases .release-card-current .release-card-actions { padding-top: 18px; }
+}
+
